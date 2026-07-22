@@ -1,0 +1,36 @@
+# dependencies
+/node_modules
+/.pnpm
+/.pnpm-store
+
+# next.js build outputs
+/.next/
+/out/
+/build/
+/dist/
+
+# local environment files (protect secrets like GROQ_API_KEY & QDRANT_API_KEY)
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vercel & deployment build cache
+.vercel
+
+# TypeScript & Next build artifacts
+*.tsbuildinfo
